@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Hope Tours - Essaouira</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#0d6efd;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#003f7f;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:url("https://i.notretemps.com/1200x0/smart/2025/05/28/essaouira.jpeg") center/cover;
+height:450px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:rgb(20, 9, 9);
+font-size:40px;
+font-weight:bold;
+}
+
+section{
+padding:40px;
+}
+
+h2{
+color:#0d6efd;
+}
+
+.places{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card p{
+padding:15px;
+}
+
+.tours{
+background:#e9f2ff;
+}
+
+.booking form{
+background:white;
+padding:20px;
+border-radius:10px;
+max-width:500px;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#0d6efd;
+color:white;
+border:none;
+padding:12px;
+width:100%;
+font-size:16px;
+cursor:pointer;
+}
+
+footer{
+background:#003f7f;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Hope Tours Maroc</h1>
+<p>Découvrez la magie d'Essaouira</p>
+</header>
+
+<nav>
+<a href="#about">À propos</a>
+<a href="#places">Lieux touristiques</a>
+<a href="#tours">Nos Tours</a>
+<a href="#booking">Réservation</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+Bienvenue à Essaouira
+</div>
+
+<section id="about">
+<h2>À propos de nous</h2>
+<p>
+Hope Tours est une agence de voyage marocaine spécialisée dans les excursions à Essaouira
+et dans tout le Maroc. Nous organisons des circuits touristiques, des visites guidées,
+des excursions dans le désert et des voyages culturels.
+</p>
+</section>
+
+<section id="places">
+<h2>Lieux touristiques à Essaouira</h2>
+
+<div class="places">
+
+<div class="card">
+<img src="https://rustytraveltrunk.com/wp-content/uploads/2019/08/Essaouira-medina-5.jpg">
+<p><b>La Médina d’Essaouira</b><br>
+Une médina historique classée au patrimoine mondial de l'UNESCO avec ses ruelles et ses marchés traditionnels.
+</p>
+</div>
+
+<div class="card">
+<img src="https://static.wixstatic.com/media/b1b399_143abc9e41154cddb380f45cb2b1cad8~mv2.jpeg/v1/fill/w_568,h_378,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/b1b399_143abc9e41154cddb380f45cb2b1cad8~mv2.jpeg">
+<p><b>Le Port d’Essaouira</b><br>
+Un port de pêche célèbre avec ses bateaux bleus et son atmosphère authentique.
+</p>
+</div>
+
+<div class="card">
+<img src="https://media.decathlontravel.com/assets/GTV4Y4.jpg">
+<p><b>La Plage d’Essaouira</b><br>
+Une plage magnifique idéale pour le surf, le kitesurf et les promenades.
+</p>
+</div>
+
+<div class="card">
+<img src="https://almanatour.com/wp-content/uploads/2024/11/muralla-de-Skala-de-la-Ville.jpg">
+<p><b>Skala de la Ville</b><br>
+Une ancienne forteresse avec une vue spectaculaire sur l'océan Atlantique.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="tours" class="tours">
+<h2>Nos Tours</h2>
+
+<ul>
+<li>Excursion guidée dans la Médina</li>
+<li>Tour Essaouira – Marrakech</li>
+<li>Excursion désert Sahara</li>
+<li>Visite des coopératives d'huile d'argan</li>
+<li>Surf et activités nautiques</li>
+</ul>
+
+</section>
+
+<section id="booking" class="booking">
+
+<h2>Réservation</h2>
+
+<form>
+
+<label>Nom</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<label>Date du voyage</label>
+<input type="date">
+
+<label>Tour choisi</label>
+<select>
+<option>Visite Essaouira</option>
+<option>Excursion Sahara</option>
+<option>Tour Marrakech</option>
+<option>Surf Experience</option>
+</select>
+
+<button>Réserver maintenant</button>
+
+</form>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<p>
+📍 Essaouira, Maroc<br>
+📞 +212 657-079731<br>
+✉ contact@hopetours.ma
+</p>
+
+</section>
+
+<footer>
+© 2026 Hope Tours Maroc / Amal Amrani - Tous droits réservés
+</footer>
+
+</body>
+</html>
